@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancia</title>
+</head>
+<body>
+    <header>
+    <h1>Tu Alcancia Digital</h1>
+    </header>
+    <section class="form">
+        <h2>AHORRAR</h2>
+        <br>
+        <form action="ahorro">
+            <label for="monedas">Ahorrar Monedas</label>
+            <br>
+            <select id="monedas">
+                <option value="0">agrega una moneda</option>
+                <option value="0">$0</option>
+                <option value="1">$1</option>
+                <option value="2">$2</option>
+                <option value="5">$5</option>
+                <option value="10">$10</option>
+            </select>
+            <br>
+             <label for="billetes">Ahorrar Billetes</label>
+             <br>
+            <select id="billetes">
+                <option value="0">agrega un billete</option>
+                <option value="20">$20</option>
+                <option value="50">$50</option>
+                <option value="100">$100</option>
+                <option value="200">$200</option>
+                <option value="500">$500</option>
+            </select>
+            <br></br>
+            <input id="btnGuardar" type="submit" value="Guardar">
+        </form>
+
+        <br></br>
+        <h2>RETIRAR</h2>
+        <label for="cantidad">Retiro:</label>
+        <input type="number" id="cantidad" placeholder="0">
+        <input id="btnRetirar" type="button" value="Retirar">
+
+        <h3>Movimientos-Saldo</h3>
+        <div id="listaMovimientos"></div>
+        <script src="js/miScript.js"></script>
+
+    </section>
+</body>
+</html>
